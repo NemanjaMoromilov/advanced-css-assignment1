@@ -1,0 +1,23 @@
+a[href*="google.com"]:link,
+a[href*="google.com"]:visited {
+    color: green;
+}
+a[href*="link-group.eu"]:link,
+ a[href*="link-group.eu"]:visited {
+     color: red;
+ }
+#second-div p:nth-of-type(odd){
+    color: red;
+
+}
+#second-div p:nth-of-type(even){
+     color: blue;
+ }
+#first-div > p:nth-of-type(1)::after,
+#first-div > p:nth-of-type(2)::after {
+    content: " - NEW";
+    color: yellow;}
+
+body > p:nth-of-type(3):hover {
+    font-style: italic;
+}
